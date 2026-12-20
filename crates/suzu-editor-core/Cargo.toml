@@ -2,7 +2,7 @@
 name = "suzu-editor-core"
 version = "0.2.1"
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 rust-version.workspace = true
 
 [dependencies]

@@ -39,7 +39,7 @@ cargo test -p suzu-script --features lua
 依赖变更后重新生成第三方许可证声明：
 
 ```powershell
-cargo about generate about-markdown.hbs --workspace --locked --fail -o THIRD_PARTY_LICENSES.md
+pwsh -File ./scripts/update-third-party-licenses.ps1
 ```
 
 ## Benchmark Smoke Test

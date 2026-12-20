@@ -12,7 +12,7 @@ Project Suzu 支持两条发布路径：本地桌面打包和 GitHub tag release
 
 脚本会构建整个 workspace，复制示例 binary 和桌面工具，包括 `suzu-player`、`suzu-launcher`、`suzu-editor`、`suzu-xp3-viewer`，收录英文和中文用户文档、`templates/starter-vn`、`templates/minimal-vn`、hello-world 和 short-demo 的 `.suzupack` 资源、JSON manifest，并生成 `dist/project-suzu-desktop.zip`。
 
-发布包也包含 Project Suzu 图标与品牌说明、`CONTRIBUTING.md` / `CONTRIBUTING.zh-CN.md`、`SECURITY.md` / `SECURITY.zh-CN.md`、`LEGAL.md` / `LEGAL.zh-CN.md`、`LICENSE-MIT`、`LICENSE-APACHE`、`THIRD_PARTY_LICENSES.md`、`THIRD_PARTY_LICENSES.zh-CN.md`、`CHANGELOG.md` 和 `CHANGELOG.zh-CN.md`。
+发布包也包含 Project Suzu 图标与品牌说明、`CONTRIBUTING.md` / `CONTRIBUTING.zh-CN.md`、`SECURITY.md` / `SECURITY.zh-CN.md`、`LEGAL.md` / `LEGAL.zh-CN.md`、包含两种授权选项的 `LICENSE`、`THIRD_PARTY_LICENSES.md`、`THIRD_PARTY_LICENSES.zh-CN.md`、`CHANGELOG.md` 和 `CHANGELOG.zh-CN.md`。
 
 不构建，只检查打包输入：
 

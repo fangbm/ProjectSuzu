@@ -39,7 +39,7 @@ The `-Check` mode validates package inputs without building. The full packaging 
 Regenerate third-party notices after dependency changes:
 
 ```powershell
-cargo about generate about-markdown.hbs --workspace --locked --fail -o THIRD_PARTY_LICENSES.md
+pwsh -File ./scripts/update-third-party-licenses.ps1
 ```
 
 ## Benchmark Smoke Test

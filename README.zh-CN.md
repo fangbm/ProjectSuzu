@@ -218,10 +218,4 @@ cargo test -p suzu-script --features lua
 
 ## 许可证
 
-本项目采用双许可证：
-
-```text
-MIT OR Apache-2.0
-```
-
-详见 `LICENSE-MIT` 和 `LICENSE-APACHE`。
+本项目的自有代码采用 MITNC-1.0 或 PALAE-1.0，使用者可任选其一。两份条款全文见 [LICENSE](LICENSE)，第三方依赖的许可证见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。

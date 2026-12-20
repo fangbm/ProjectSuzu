@@ -9,14 +9,14 @@
 依赖发生变化后运行：
 
 ```powershell
-cargo about generate about-markdown.hbs --workspace --locked --fail -o THIRD_PARTY_LICENSES.md
+pwsh -File ./scripts/update-third-party-licenses.ps1
 ```
 
 生成后请检查：
 
 - 许可证汇总是否合理。
 - 是否出现未知或不兼容许可证。
-- 新依赖是否符合项目的 `MIT OR Apache-2.0` 分发边界。
+- 随 Project Suzu 分发新依赖时，是否满足该依赖的原始许可证要求。
 - Release 包是否同时包含 `THIRD_PARTY_LICENSES.md` 和本中文导读。
 
 ## 当前收录内容

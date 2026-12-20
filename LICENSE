@@ -1,0 +1,236 @@
+Project Suzu License
+SPDX-License-Identifier: LicenseRef-MITNC-1.0 OR LicenseRef-Patent-No-Anthropic-1.0
+
+You may use Project Suzu under either license below, at your option.
+Third-party material and Project Suzu branding are subject to their
+respective license terms and notices.
+
+========================================================================
+
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 Project Suzu contributors
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+========================================================================
+
+Patent and Attribution License with Anthropic Exclusion
+Version 1.0
+SPDX-License-Identifier: LicenseRef-Patent-No-Anthropic-1.0
+
+Copyright (c) 2026 Project Suzu contributors
+
+1. Scope and definitions
+
+The "Work" is the material marked as covered by this license, including
+incorporated Contributions. A "Contribution" is original material intentionally
+submitted for inclusion in the Work by a person authorized to submit it. A
+"Licensor" is the copyright holder applying this license or a contributor
+licensing an incorporated Contribution on these terms.
+
+An "Excluded Party" is Anthropic, PBC, its successors, or an entity that directly
+or indirectly controls, is controlled by, or shares a controlling entity with
+Anthropic, PBC or a successor. Control means power to direct an entity's
+management or policies, including through ownership or contract. An Excluded
+Party also includes any person or entity acting for or on behalf of any of the
+foregoing, but only when acting in that capacity. Activity carried out through
+a model, crawler, product, service, or other system operated for an Excluded
+Party is treated as activity of that party when carried out on its behalf.
+
+2. Copyright permission
+
+Subject to this license, each Licensor grants each recipient other than an
+Excluded Party a worldwide, nonexclusive, perpetual, royalty-free license under
+the copyright and similar rights that the Licensor may grant in the Work. The
+recipient may use, reproduce, modify, publicly display or perform, distribute,
+sell copies of, and sublicense the Work in source or other form. These grants
+are irrevocable except as provided in Section 8.
+
+3. Patent permission
+
+Subject to this license, each Licensor grants each recipient other than an
+Excluded Party a worldwide, nonexclusive, perpetual, royalty-free patent license
+to make or have made, use, sell or offer to sell, import, and otherwise transfer
+the Work. For each Licensor, the grant covers only claims the Licensor may
+license that are necessarily infringed by its contribution alone or as combined
+with the Work when that contribution was incorporated. For the Licensor of the
+original Work, the original version counts as its contribution. The grant is
+irrevocable except as provided in Section 8.
+
+4. Redistribution and modification
+
+If you distribute the Work or a derivative work in any form, you must do all of
+the following.
+
+(a) Supply recipients with the complete text of this license and retain the
+    copyright, patent, trademark, and attribution notices that apply to the
+    material you distribute.
+
+(b) Mark modified files so recipients can tell you changed them. If the Work
+    includes a NOTICE file, carry forward the applicable notices in a readable
+    NOTICE file, accompanying documentation, or a customary notices display.
+    These notices serve as attribution and do not alter this license.
+
+(c) Preserve Section 5 in the terms under which you pass on the Work and in any
+    terms governing material that incorporates or is derived from the Work to
+    the extent its use or distribution requires permission from a Licensor.
+
+You may apply your own terms to your original additions or to a derivative work
+as a whole, provided you comply with these conditions and those terms preserve
+the restrictions on the covered material. Separately licensed material remains
+subject to the terms applicable to that material.
+
+5. Anthropic Exclusion
+
+No grant in this license extends to an Excluded Party. Each Licensor expressly
+reserves its rights against Excluded Parties with respect to use of the Work,
+including copying, crawling, indexing, extraction, text and data mining,
+training, distillation, model evaluation, and dataset creation. For text and
+data mining by or on behalf of an Excluded Party, this is an express reservation
+of rights to the extent the Licensor may reserve them under applicable law,
+including Article 4(3) of Directive (EU) 2019/790 where it applies.
+
+You may not sublicense the Work to an Excluded Party or knowingly send, supply,
+or transfer the Work to one, including through an intermediary. This condition
+also applies to material derived from the Work to the extent that supplying it
+requires permission from a Licensor. Making the Work available in a public
+repository or on a public website does not by itself violate this condition.
+
+Independent recipients may use tools and services for their own purposes,
+subject to the preceding conditions. A recipient's use of such a tool or
+service grants an Excluded Party no right under this license to process,
+retain, train on, evaluate, or otherwise use the Work.
+
+Rights available independently under applicable law or a separate license
+continue to apply.
+
+6. Contributions
+
+Unless you expressly say otherwise when submitting a Contribution, you submit
+it under these terms. Any separate agreement you have signed with a Licensor
+about that Contribution continues to govern to the extent it applies.
+
+7. Trademarks
+
+This license grants no trademark rights. You may identify the origin of the
+Work and reproduce required notices to the extent allowed by applicable law.
+
+8. Termination
+
+If you bring a patent claim in litigation, including a counterclaim or
+cross-claim, alleging direct or contributory patent infringement by the Work
+or an incorporated Contribution, the patent permissions this license grants
+you for that Work end when you file that claim.
+
+If you breach a condition of this license, your permissions under it end
+automatically. If you are an eligible recipient and cure an unintentional
+breach within 30 days of receiving written notice from the relevant Licensor,
+the permissions terminated because of that breach are reinstated. This does
+not reinstate patent permissions terminated due to litigation. Your breach
+does not terminate the permissions of recipients who comply with this license.
+
+If a provision is unenforceable, it is limited to the extent required by
+applicable law. The remaining provisions continue to apply.
+
+9. Warranty and liability
+
+THE WORK IS PROVIDED AS IS. TO THE EXTENT PERMITTED BY LAW, THE LICENSORS MAKE
+NO EXPRESS OR IMPLIED WARRANTY OR CONDITION, INCLUDING AS TO TITLE,
+NONINFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU
+ASSUME THE RISKS OF USE AND DISTRIBUTION.
+
+TO THE EXTENT PERMITTED BY LAW, A LICENSOR IS NOT LIABLE UNDER ANY LEGAL THEORY
+FOR DAMAGES ARISING FROM THIS LICENSE OR THE USE OR INABILITY TO USE THE WORK,
+INCLUDING DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
+DAMAGES, EVEN IF WARNED OF THE POSSIBILITY. YOU MAY OFFER WARRANTY, SUPPORT,
+OR INDEMNITY ON YOUR OWN BEHALF AND AT YOUR OWN RISK.
+
+Permission to reuse the license text
+
+Anyone may copy this license text for adoption or adapt it to draft a different
+license. Use a different name and identifier if you change the terms. This
+permission applies to the license text itself.

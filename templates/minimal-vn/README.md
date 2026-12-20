@@ -15,4 +15,4 @@ Use it as a starting point by changing:
 - `src/main.rs`: title screen text, asset paths, fallback textures.
 - `assets/`: images, audio, and manifests for your project.
 
-The template is stored inside the Project Suzu repository and therefore uses local path dependencies. If you copy it outside the repository, update the `suzu-app` and `suzu-platform` dependency paths first.
+The template is stored inside the Project Suzu repository and therefore uses local path dependencies. If you copy it outside the repository, update the `suzu-app` and `suzu-platform` dependency paths. Copy the [Project Suzu license terms](../../LICENSE) alongside the template and update the `license-file` path in `Cargo.toml`.
